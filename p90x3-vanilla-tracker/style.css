@@ -1,0 +1,103 @@
+:root {
+    --bg: #1a1a1a;
+    --card: #2d2d2d;
+    --text: #ffffff;
+    --accent: #f39c12;
+    --success: #27ae60;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 0;
+    padding-bottom: 80px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    padding: 20px;
+    border-bottom: 1px solid #333;
+    z-index: 100;
+    text-align: center;
+}
+
+h1 { margin: 0 0 10px 0; font-size: 1.5rem; text-transform: uppercase; letter-spacing: 1px; }
+
+.progress-container {
+    width: 100%;
+    background-color: #444;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: var(--accent);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+#progressText { font-size: 0.9rem; color: #888; margin-top: 5px; }
+
+.week-header {
+    padding: 20px 20px 5px 20px;
+    color: var(--accent);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.day-card {
+    background: var(--card);
+    margin: 10px 20px;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.1s;
+    user-select: none;
+}
+
+.day-card:active { transform: scale(0.98); }
+
+.day-card.completed {
+    background: var(--success);
+    color: white;
+}
+
+.day-info h3 { margin: 0; font-size: 1.1rem; }
+.day-info span { font-size: 0.8rem; opacity: 0.7; }
+
+.checkbox {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #555;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.completed .checkbox { border-color: white; background: white; color: var(--success); }
+.completed .checkbox::after { content: '✔'; font-weight: bold; }
+
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
+#resetBtn {
+    background: transparent;
+    border: 1px solid #555;
+    color: #888;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+}

@@ -1,0 +1,20 @@
+{
+  "name": "X3 Classic Tracker",
+  "short_name": "X3 Tracker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#222222",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/f39c12/ffffff?text=X3",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/f39c12/ffffff?text=X3",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
